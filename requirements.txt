@@ -1,0 +1,2 @@
+# Project requirements
+torch>=2.0.0
